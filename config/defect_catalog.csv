@@ -1,0 +1,64 @@
+code,category,component,name,severity
+AIL,Audio,audio,Incorrect dub locale,Critical
+AQIAD,Audio,audio,Audio cuts out intermittently,Critical
+AQIBT,Audio,audio,Poor or inaccurate dub/translation,Major
+AQIOA,Audio,audio,Original and dubbed audio overlap,Critical
+AQIS,Audio,audio,Missing audio channels,Critical
+AQISD,Audio,audio,Static or noise corruption in audio,Critical
+AVSD,Audio,audio,Dubbed audio out of sync,Critical
+DAIL,Audio,audio,Descriptive audio wrong for locale,Major
+CAI,Artwork,artwork,Wrong cover art,Major
+CAM,Artwork,artwork,Missing cover art,Major
+EAI,Artwork,artwork,Wrong episode art,Minor
+HAM,Artwork,artwork,Missing hero art,Minor
+IQAR,Artwork,artwork,Stretched or distorted art,Major
+IQBP,Artwork,artwork,Blurry or pixelated art,Major
+IQET,Artwork,artwork,Extra text,Major
+IQFT,Artwork,artwork,Title text too small,Major
+IQLP,Artwork,artwork,Added borders,Minor
+IQOSG,Artwork,artwork,Key elements in overlay zones,Major
+IQPL,Artwork,artwork,Studio or network logo,Major
+IQS,Artwork,artwork,Spoilers,Major
+IQTR,Artwork,artwork,Truncated or missing title,Major
+IQVFL,Artwork,artwork,Format references or logos,Critical
+MAM,Artwork,artwork,Missing movie art,Major
+EWDM,Avail,avails,Mismatched window dates across episodes,Critical
+MPRC,Avail,avails,Missing pricing,Critical
+OVLP,Avail,avails,Overlapping window from typo,Critical
+PTIER,Avail,avails,Wrong price type,Major
+QLTY,Avail,avails,Wrong quality format,Critical
+TVSK,Avail,avails,SKU mismatch with metadata,Critical
+WKTP,Avail,avails,Wrong work type,Major
+EMNM,Availability,metadata,Episode missing metadata delivery,Critical
+AMDC,Availability,metadata,Missing dubcard,Minor
+PDCE,Metadata,metadata,Localized metadata missing for episodes,Major
+PDDM,Metadata,metadata,Missing director,Minor
+PDGI,Metadata,metadata,Wrong genre,Minor
+PDIOV,Metadata,metadata,Wrong original language,Major
+PDMMA,Metadata,metadata,Missing metadata,Major
+PDRDI,Metadata,metadata,Wrong release date,Minor
+PDS,Metadata,metadata,Series sequence gaps,Critical
+PDSGSP,Metadata,metadata,Synopsis grammar/spelling,Minor
+PDSSM,Metadata,metadata,Missing short synopsis,Major
+PDTI,Metadata,metadata,Wrong title,Critical
+RM,Metadata,metadata,Missing rating,Minor
+TTAIL,Timed Text,timed_text,Wrong language or dialect,Critical
+TTAMT,Timed Text,timed_text,Mistranslation,Major
+TTFS,Timed Text,timed_text,Spelling errors,Major
+TTMTEC,Timed Text,timed_text,Empty caption file,Major
+TTMTS,Timed Text,timed_text,Over 10% of events missing or broken,Major
+TTOS,Timed Text,timed_text,10%+ of subtitles out of sync,Critical
+TTQIV,Timed Text,timed_text,Invalid timed text file,Major
+TTQSD,Timed Text,timed_text,Subtitles drop out,Major
+TTSG,Timed Text,timed_text,Style guide violations,Minor
+WTTP,Timed Text,timed_text,Wrong title's timed text,Critical
+CMV,Video,video,Missing content,Critical
+VQIB,Video,video,Color bars,Critical
+VQIBIS,Video,video,Burned-in subtitles,Major
+VQIBS,Video,video,Unintended black screen,Critical
+VQIFF,Video,video,Frozen frames,Critical
+VQIMB,Video,video,Macroblocking,Critical
+VQIPR,Video,video,Poor resolution,Critical
+VQITR,Video,video,Truncated video,Critical
+VQPL,Video,video,Persistent logo overlay,Major
+WCP,Video,video,Wrong content playing,Critical

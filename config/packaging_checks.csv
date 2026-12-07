@@ -1,0 +1,7 @@
+code,component,name,source_note
+ALID_MISMATCH,manifest,ALID/AltID differs across EMA Avails / MEC / MMC,Video Central: top cause of ingestion failures
+MANUAL_XML,metadata,MEC/MMC XML created manually instead of auto-generated,Video Central packaging requirements
+MISSING_TVOD_PRICING,avails,TVOD avail missing PriceType / PriceValue / PriceCurrency,Video Central packaging requirements
+MISSING_FORCED_NARRATIVE,audio,Alternate audio delivered without its forced narrative,Video Central packaging requirements
+DUBCARD_STILL_IMAGE,video,Dub card delivered as a still image instead of video,Video Central packaging requirements
+EMA_ROW_LIMIT,avails,EMA Avails file over 60000 rows,Video Central packaging requirements
